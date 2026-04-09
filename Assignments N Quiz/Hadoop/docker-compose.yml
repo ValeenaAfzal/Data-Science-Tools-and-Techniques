@@ -1,0 +1,11 @@
+services:
+  singleNode:
+    image: bde2020/hadoop-base:2.0.0-hadoop3.2.1-java8
+    container_name: singleNode
+    ports:
+      - "9870:9870"
+      - "8088:8088"
+      - "9000:9000"
+    environment:
+      - CLUSTER_NAME=singleNode
+    command: tail -f /dev/null
